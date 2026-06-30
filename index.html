@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina la Película</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENÚ PRINCIPAL -->
+    <div id="menu" class="pantalla">
+
+        <h1>🎬 Adivina la Película</h1>
+        <h2>💬 Adivina la Frase</h2>
+
+        <button id="jugar">▶️ Jugar</button>
+        <button id="logros">🏆 Logros</button>
+        <button id="tienda">🛒 Tienda</button>
+        <button id="ajustes">⚙️ Ajustes</button>
+        <button id="creditos">ℹ️ Créditos</button>
+
+    </div>
+
+    <!-- PANTALLA DEL JUEGO -->
+    <div id="juego" class="pantalla" style="display:none;">
+
+        <h2>🪙 Monedas: <span id="monedas">0</span></h2>
+
+<h3>
+    📖 <span id="numeroPregunta">1</span>/<span id="totalPreguntas">100</span>
+    &nbsp;&nbsp;
+    ✅ <span id="aciertos">0</span>
+    &nbsp;&nbsp;
+    ❌ <span id="fallos">0</span>
+</h3>
+
+<h1 id="frase"></h1>
+
+<div id="opciones"></div>
+
+<button id="pista">💡 Pista (25 🪙)</button>
+
+<button id="siguiente" style="display:none;">
+    ➡️ Siguiente
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+<script src="preguntas.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
